@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="tvTitle" type="id" />
+    <item name="tvSub" type="id" />
+    <item name="topGuide" type="id" />
+    <item name="tvLogo" type="id" />
+    <item name="etEmail" type="id" />
+    <item name="etPassword" type="id" />
+    <item name="cbRemember" type="id" />
+    <item name="tvForget" type="id" />
+    <item name="btnLogin" type="id" />
+    <item name="btnGoogle" type="id" />
+    <item name="tvSignup" type="id" />
+</resources>

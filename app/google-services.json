@@ -1,0 +1,76 @@
+{
+  "project_info": {
+    "project_number": "534929387319",
+    "project_id": "the-movie-8b6aa",
+    "storage_bucket": "the-movie-8b6aa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:534929387319:android:8ec0155f173fd9c628b4b2",
+        "android_client_info": {
+          "package_name": "com.mye.themovie"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "534929387319-5msrmhrlroebsn002ovdhios2hu9irqm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB06C1m6pCNj2q8E4ygTEFGZzDldqfFWA0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "534929387319-5msrmhrlroebsn002ovdhios2hu9irqm.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:534929387319:android:91e0c1605f6f650128b4b2",
+        "android_client_info": {
+          "package_name": "com.our.key"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "534929387319-l2om920j3k96dctau6rmqf4n255qqt5o.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.our.key",
+            "certificate_hash": "d5b244215f4f9ab2befdfb0ff0a946bdc4f94252"
+          }
+        },
+        {
+          "client_id": "534929387319-5msrmhrlroebsn002ovdhios2hu9irqm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB06C1m6pCNj2q8E4ygTEFGZzDldqfFWA0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "534929387319-5msrmhrlroebsn002ovdhios2hu9irqm.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
